@@ -1,0 +1,20 @@
+:root{color-scheme:light;--paper:#f5f0e6;--ink:#332e28;--rust:#835838;--line:#c6b7a2}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 "Songti TC",Georgia,serif}
+main{max-width:680px;min-height:100svh;margin:auto;padding:22px clamp(18px,5vw,38px) 32px;text-align:center;overflow:hidden}
+header{display:flex;justify-content:space-between;align-items:center;padding:0 0 12px;border-bottom:1px solid var(--line);letter-spacing:.19em}time{font:14px Georgia,serif;letter-spacing:.07em;color:var(--rust)}
+.english{font:italic 20px Georgia,serif;color:var(--rust);margin:30px 0 4px}
+h1{font-size:clamp(33px,7vw,49px);line-height:1.3;font-weight:500;letter-spacing:.06em;margin:0}
+#guide{margin:12px auto;max-width:27em;min-height:3.3em;text-wrap:balance}
+#stack,#strip{height:clamp(218px,39svh,315px);margin:12px auto 15px}
+#stack{display:grid;place-items:center;position:relative;touch-action:pan-y;user-select:none;cursor:grab}
+#stack:active{cursor:grabbing}#stack i,.slot i{background:#302c27 url(card-back.jpg) center/cover;border-radius:6px;box-shadow:1px 3px 9px #382e2447;border:1px solid #c9bdad}
+#stack i{position:absolute;height:76%;aspect-ratio:325/559;transform-origin:center 89%;--hand:0px;--bend:0deg;transform:translateX(var(--hand)) rotate(calc(var(--base) + var(--bend)));transition:transform .3s ease-out;pointer-events:none}
+#stack.drag i{transition:none}
+#strip{width:100%;display:flex;align-items:center;overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;scrollbar-width:thin;scrollbar-color:#b8a68e transparent;padding:15px 5px;isolation:isolate}
+.slot{position:relative;display:block;flex:0 0 46px;height:78%;padding:0;outline-offset:-4px} .slot i{position:absolute;display:block;left:0;top:0;height:100%;aspect-ratio:325/559;pointer-events:none;transition:transform .18s}.slot:last-child{flex-basis:clamp(101px,15vh,145px)}
+.slot[aria-pressed=true],.slot:focus-visible{z-index:1}.slot[aria-pressed=true] i{transform:translateY(-13px);outline:2px solid var(--rust)}
+.slot b{position:absolute;bottom:-25px;left:8px;font:12px Georgia,serif;color:#715c4b}.slot:first-child:disabled{opacity:.52}
+button{border:0;background:none;color:inherit;cursor:pointer;font:inherit;touch-action:manipulation}button:focus-visible{outline:3px solid var(--rust)}button:disabled{cursor:default;opacity:.5}
+#controls,#rail{display:flex;align-items:center;justify-content:center;gap:14px}#rail button{min-width:44px;height:44px;border:1px solid var(--line);border-radius:50%}#position{font:14px system-ui;color:var(--rust);min-width:7em}
+#primary{border-radius:30px;padding:11px 26px;background:var(--ink);color:var(--paper)}#secondary{padding:10px 3px;text-decoration:underline;text-underline-offset:4px}#notice,small{font:14px/1.65 system-ui;color:#645546}#notice{margin:12px auto}#notice:empty{display:none}
+small{display:block;margin:18px auto 0}[hidden]{display:none!important}@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}

@@ -1,18 +1,14 @@
 <!doctype html>
-<html lang="zh-Hant"><head>
-<meta charset="utf-8"><meta name="liff-id" content="2013185519-u52JVYlY"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f5f0e6">
-<title>每日抽牌｜吉光所</title><link rel="stylesheet" href="table-v2.css">
-<script defer src="deck-v2.js"></script><script defer src="draw-v2.js"></script>
-</head><body><main>
-<header><span>吉光所</span><time id="date"></time></header>
-<section id="table"><p class="english">Daily Tarot</p><h1 id="heading" tabindex="-1">每日抽牌</h1>
-<p id="guide">心裡放著一件今天在意的事，準備好就洗牌。</p>
-<div id="deck" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
-<div id="choices"></div>
-<div id="controls"><button id="shuffle" class="primary">洗牌</button><button id="back" hidden>換一疊</button></div>
-<label id="consent" hidden><input id="allow" type="checkbox">我在吉光所聊天室，翻牌時自動送出日運關鍵字</label>
-<small>78 張牌・含正逆位・每天一抽</small></section>
-<section hidden id="result" aria-labelledby="title"><p class="english">Daily Reading</p><h1 id="title" tabindex="-1"></h1>
-<p id="englishName"></p><img id="portrait" alt=""><article><p id="reading"></p><aside><span>留給今天的問題</span><p id="question"></p></aside></article>
-<a id="action" class="primary">到吉光所 LINE 領取日運</a><p id="status" role="status"></p></section>
-<noscript>請開啟瀏覽器的 JavaScript 以使用洗牌功能。</noscript></main></body></html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="liff-id" content="2013185519-u52JVYlY">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f5f0e6">
+<title>每日抽牌｜吉光所</title><link rel="stylesheet" href="table-v3.css">
+<script defer src="names-v3.js"></script><script defer src="draw-v3.js"></script></head><body>
+<main><header><span>吉光所</span><time id="date"></time></header>
+<p class="english">Daily Tarot</p><h1 id="heading" tabindex="-1">每日抽牌</h1>
+<p id="guide">想一件今天在意的事。手指按住牌堆，左右滑動洗牌。</p>
+<div id="stack" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div id="strip" hidden aria-label="橫向牌列"></div>
+<div id="rail" hidden><button id="prev" aria-label="往左看牌">←</button><output id="position"></output><button id="next" aria-label="往右看牌">→</button></div>
+<p id="notice" role="status"></p><div id="controls"><button id="primary">點按洗牌</button><button id="secondary" hidden></button></div>
+<small id="foot">78 張牌・含正逆位・每天一抽</small>
+<noscript>開啟 JavaScript 即可使用抽牌。</noscript></main></body></html>
